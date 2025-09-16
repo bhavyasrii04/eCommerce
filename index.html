@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Shop</h1>
+    <div>
+      <button id="logout-btn">Logout</button>
+      <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main id="products-container">
+    <h2>Products</h2>
+    <div class="products">
+      <!-- Sample Products -->
+      <div class="product">
+        <img src="card-image1.jpg" alt="Product 1">
+        <h3>Product 1</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product Name', 29.99)">Add to Cart</button>
+
+      </div>
+      <div class="product">
+        <img src="card-image2.jpg" alt="Product 2">
+        <h3>Product 2</h3>
+        <p>$15</p>
+        <button onclick="addToCart('Product 2', 15)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image3.jpg" alt="Product 3">
+        <h3>Product 3</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Product 3', 20)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image4.jpg" alt="Product 4">
+        <h3>Product 4</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 4', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image5.jpg" alt="Product 5">
+        <h3>Product 5</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 5', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image6.jpg" alt="Product 6">
+        <h3>Product 6</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 6', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image7.jpg" alt="Product 7">
+        <h3>Product 7</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 7', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image8.jpg" alt="Product 8">
+        <h3>Product 8</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 8', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image9.jpg" alt="Product 9">
+        <h3>Product 9</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 9', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image10.jpg" alt="Product 10">
+        <h3>Product 10</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 10', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image11.jpg" alt="Product 11">
+        <h3>Product 11</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 11', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="card-image12.jpg" alt="Product 12">
+        <h3>Product 12</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Product 12', 10)">Add to Cart</button>
+      </div>
+      <!-- Add more products as needed -->
+    </div>
+  </main>
+
+  <!-- Cart Popup -->
+   <button id="view-cart-btn">View Cart</button>
+  <div id="cart-popup" class="hidden">
+    <button id="close-cart-btn">Close Cart</button>
+    <ul id="cart-items"></ul>
+    <p>Total: ₹<span id="total-price">0</span></p>
+  </div>
+  <span id="cart-count">0</span>
+  <script src="script.js"></script>
+</body>
+</html>
